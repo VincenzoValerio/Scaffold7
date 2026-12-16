@@ -2,9 +2,6 @@ import { useState } from "react"
 
 export default function ToDoList() {
 
-	//Preparo lo state con un array vuoto (la lista dei todo)
-	const [todoList, setTodoList] = useState([])
-
 	//Preparo lo state con un oggetto dove inserire la nuova todo
 	const [formData, setFormData] = useState({
 		titolo: "",
@@ -16,14 +13,7 @@ export default function ToDoList() {
 	//Metodo per inserire il nuovo oggetto nell'array
 	function addTodo() {
 
-		const nuovaLista = [
-			...todoList,
-			formData
-		]
-
 		console.log(formData)
-
-		setTodoList(nuovaLista)
 
 		setFormData({
 			titolo: "",
@@ -37,8 +27,8 @@ export default function ToDoList() {
 	function handleChange(event) {
 
 		const nomeCampo = event.target.name
-		const nuovoValore = event.target.value
 		const tipoCampo = event.target.type
+		let nuovoValore = "" // da recuperare!
 
 		console.log("Campo interessato", nomeCampo)
 		console.log("Tipo campo", tipoCampo)
