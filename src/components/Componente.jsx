@@ -1,13 +1,13 @@
-import { useState } from "react";
+import { useState } from "react"
 
 //Componente di Scaffold da cui partire per crearne nuovi
 
-function Componente() {
+export default function Componente() {
 
-	let [count, setCount] = useState(0);
+	let [count, setCount] = useState(0)
 
 	function incrementa() {
-		setCount(count + 1);
+		setCount(count + 1)
 	}
 
 	return (
@@ -21,5 +21,3 @@ function Componente() {
 		</div>
 	)
 }
-
-export default Componente;

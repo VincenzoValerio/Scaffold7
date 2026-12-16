@@ -1,7 +1,7 @@
-import PlayGround from "./components/PlayGround";
-import ToDoList from "./components/ToDoList";
+import PlayGround from "./components/PlayGround"
+import ToDoList from "./components/ToDoList"
 
-function App() {
+export default function App() {
 
 
 	return (
@@ -11,5 +11,3 @@ function App() {
 		</>
 	)
 }
-
-export default App

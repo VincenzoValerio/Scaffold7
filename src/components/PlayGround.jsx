@@ -1,13 +1,13 @@
-import { useState } from "react";
+import { useState } from "react"
 
 //Componente per fare test veloci, importato in app (commentato)
 
-function PlayGround() {
+export default function PlayGround() {
 
-	let [count, setCount] = useState(0);
+	let [count, setCount] = useState(0)
 
 	function incrementa() {
-		setCount(count + 1);
+		setCount(count + 1)
 	}
 
 	return (
@@ -21,5 +21,3 @@ function PlayGround() {
 		</div>
 	)
 }
-
-export default PlayGround;
