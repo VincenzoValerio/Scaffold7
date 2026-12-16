@@ -2,6 +2,9 @@ import { useState } from "react"
 
 export default function ToDoList() {
 
+	//Preparo lo state con un array vuoto (la lista dei todo)
+	const [todoList, setTodoList] = useState([])
+
 	//Preparo lo state con un oggetto dove inserire la nuova todo
 	const [formData, setFormData] = useState({
 		titolo: "",
@@ -13,7 +16,14 @@ export default function ToDoList() {
 	//Metodo per inserire il nuovo oggetto nell'array
 	function addTodo() {
 
+		const nuovaLista = [
+			...todoList,
+			formData
+		]
+
 		console.log(formData)
+
+		setTodoList(nuovaLista)
 
 		setFormData({
 			titolo: "",
@@ -30,9 +40,9 @@ export default function ToDoList() {
 		const tipoCampo = event.target.type
 		let nuovoValore = "" // da recuperare!
 
-		console.log("Campo interessato", nomeCampo)
-		console.log("Tipo campo", tipoCampo)
-		console.log("Nuovo valore", nuovoValore)
+		// console.log("Campo interessato", nomeCampo)
+		// console.log("Tipo campo", tipoCampo)
+		// console.log("Nuovo valore", nuovoValore)
 
 		const oggettoAggiornato = {
 			...formData
@@ -53,6 +63,17 @@ export default function ToDoList() {
 	}
 
 	return <>
+
+		{/* Visualizzo lista */}
+		<div id="todo-list">
+			<h2>ToDo List</h2>
+
+			{todoList.length
+				? <ul>{todoList.map((todoItem, i) => <li key={i}>{todoItem.titolo} - {todoItem.categoria}</li>)}</ul>
+				: <p>La lista al momento è vuota</p>
+			}
+		</div>
+
 		{/* Inserimento nuovo item */}
 		<div id="todo-insert">
 
