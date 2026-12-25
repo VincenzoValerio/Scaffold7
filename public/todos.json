@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "titolo": "Controllare la posta",
+        "descrizione": "Verifica email e documenti urgenti",
+        "categoria": "lavoro",
+        "isImportante": false
+    },
+    {
+        "id": 2,
+        "titolo": "Ordine spesa",
+        "descrizione": "Comprare cibo e prodotti per la casa",
+        "categoria": "casa",
+        "isImportante": true
+    }
+]

@@ -44,12 +44,14 @@ export default function ToDoList() {
 			...formData
 		}
 
+		// // Gestione checked e value con if-else
 		// if (tipoCampo == "checkbox") {
 		// 	oggettoAggiornato[nomeCampo] = event.target.checked
 		// } else {
 		// 	oggettoAggiornato[nomeCampo] = event.target.value
 		// }
 
+		// // Gestione checked e value con ternario
 		oggettoAggiornato[nomeCampo] = tipoCampo === "checkbox"
 			? event.target.checked
 			: event.target.value
